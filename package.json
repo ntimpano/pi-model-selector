@@ -1,0 +1,9 @@
+{
+  "name": "pi-model-selector",
+  "version": "0.1.0",
+  "description": "Interactive TUI extension to select AI models per agent in Pi",
+  "private": true,
+  "pi": {
+    "extensions": ["./src/index.ts"]
+  }
+}
